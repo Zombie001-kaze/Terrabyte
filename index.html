@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#040817">
+  <title>TERRABYTE — Beyond the Ordinary | Team 6</title>
+  <meta name="description" content="Meet TERRABYTE — Team 6. Seven minds united by teamwork, creativity, leadership, and problem-solving.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23040817'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23a855f7' stroke-width='2'/%3E%3Cg transform='translate(32,32)'%3E%3Cpath d='M-4,-3 L-17,-6 L-13,-14 L-6,-18 Z' fill='%23f8fafc'/%3E%3Cpath d='M4,-3 L8,-18 L15,-12 L18,-6 Z' fill='%23cbd5e1'/%3E%3Cpath d='M4,4 L18,7 L12,15 L7,18 Z' fill='%23f8fafc'/%3E%3Cpath d='M-4,4 L-4,19 L-12,15 L-16,9 Z' fill='%23cbd5e1'/%3E%3Ccircle cx='0' cy='0' r='3' fill='%23c084fc'/%3E%3C/g%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Orbitron:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var force = params.get('intro') === '1';
+        var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (reduce && !force) return;
+        var h = window.location.hash;
+        if (h && (h === '#about' || h === '#team' || h === '#strengths' || h === '#closing' || h.indexOf('#member-') === 0) && !force) return;
+        var nav = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+        if (nav && nav.type === 'back_forward' && !force) return;
+        if (!force && window.sessionStorage && sessionStorage.getItem('terabyte_intro_seen') === '1') return;
+        document.documentElement.classList.add('is-splash-active', 'is-hero-waiting');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Cinematic Apple-Inspired Brand Intro Splash Screen -->
+  <div id="splash-screen" class="splash-screen" role="region" aria-label="TERRABYTE introduction">
+    <div class="splash-ambient" aria-hidden="true"></div>
+    <div class="splash-rim-sweep" aria-hidden="true"></div>
+
+    <div class="splash-stage">
+      <div class="splash-logo-wrap">
+        <div class="splash-logo-aura" aria-hidden="true"></div>
+        <svg class="splash-emblem" viewBox="0 0 360 360" width="220" height="220" role="img" aria-label="TERRABYTE official metallic-silver and violet aperture emblem">
+          <defs>
+            <linearGradient id="sp-ring-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#e9d5ff" stop-opacity="0.95" />
+              <stop offset="48%" stop-color="#9333ea" stop-opacity="0.82" />
+              <stop offset="85%" stop-color="#6d28d9" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#581c87" stop-opacity="0.22" />
+            </linearGradient>
+            <linearGradient id="sp-blade-light" x1="12%" y1="8%" x2="88%" y2="92%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="45%" stop-color="#dbe3ee" />
+              <stop offset="100%" stop-color="#94a3b8" />
+            </linearGradient>
+            <linearGradient id="sp-blade-shade" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#cbd5e1" />
+              <stop offset="100%" stop-color="#64748b" />
+            </linearGradient>
+            <linearGradient id="sp-violet-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#d8b4fe" />
+              <stop offset="50%" stop-color="#9333ea" />
+              <stop offset="100%" stop-color="#6d28d9" />
+            </linearGradient>
+            <linearGradient id="sp-violet-wing" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#7e22ce" stop-opacity="0.92" />
+              <stop offset="65%" stop-color="#4c1d95" stop-opacity="0.72" />
+              <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0.25" />
+            </linearGradient>
+            <linearGradient id="sp-flare-v" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#a855f7" stop-opacity="0" />
+              <stop offset="50%" stop-color="#f3e8ff" stop-opacity="1" />
+              <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="sp-flare-h" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#a855f7" stop-opacity="0" />
+              <stop offset="50%" stop-color="#f3e8ff" stop-opacity="1" />
+              <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+            </linearGradient>
+            <radialGradient id="sp-core-glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="35%" stop-color="#d8b4fe" />
+              <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+            </radialGradient>
+            <filter id="sp-violet-bloom" x="-35%" y="-35%" width="170%" height="170%">
+              <feGaussianBlur stdDeviation="3.5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+
+          <circle class="splash-ring-dashed" cx="180" cy="180" r="134" fill="none" stroke="#818cf8" stroke-width="0.75" stroke-dasharray="3 11" opacity="0.28" />
+
+          <g class="splash-emblem-orbit">
+            <circle cx="180" cy="180" r="122" fill="none" stroke="url(#sp-ring-grad)" stroke-width="1.8" />
+
+            <g class="splash-flare">
+              <polygon points="180,18 182.2,54 180,98 177.8,54" fill="url(#sp-flare-v)" filter="url(#sp-violet-bloom)" />
+              <polygon points="154,58 180,56.2 206,58 180,59.8" fill="url(#sp-flare-h)" filter="url(#sp-violet-bloom)" />
+              <circle cx="180" cy="58" r="2.6" fill="#f3e8ff" />
+            </g>
+
+            <g class="splash-flare">
+              <polygon points="6,180 54,177.8 110,180 54,182.2" fill="url(#sp-flare-h)" filter="url(#sp-violet-bloom)" />
+              <polygon points="58,164 59.6,180 58,196 56.4,180" fill="url(#sp-flare-v)" filter="url(#sp-violet-bloom)" />
+              <circle cx="58" cy="180" r="2.6" fill="#f3e8ff" />
+            </g>
+
+            <g class="splash-flare">
+              <polygon points="250,180 306,177.8 354,180 306,182.2" fill="url(#sp-flare-h)" filter="url(#sp-violet-bloom)" />
+              <polygon points="302,164 303.6,180 302,196 300.4,180" fill="url(#sp-flare-v)" filter="url(#sp-violet-bloom)" />
+              <circle cx="302" cy="180" r="2.6" fill="#f3e8ff" />
+            </g>
+          </g>
+
+          <g transform="translate(180, 180)">
+            <g class="splash-rotor">
+              <g class="emblem-shards">
+                <path d="M -34,-91 L 34,-91 L 10,-58 L -6,-76 Z" fill="url(#sp-violet-wing)" />
+                <path d="M -34,-91 L 34,-91 L 24,-86 L -25,-86 Z" fill="url(#sp-violet-rim)" />
+                <path d="M 93,-18 L 91,25 L 54,-6 L 74,10 Z" fill="url(#sp-violet-wing)" />
+                <path d="M 93,-18 L 91,25 L 86,16 L 87,-10 Z" fill="url(#sp-violet-rim)" />
+                <path d="M 35,89 L -10,96 L 16,56 L 2,76 Z" fill="url(#sp-violet-wing)" />
+                <path d="M 35,89 L -10,96 L -1,90 L 26,84 Z" fill="url(#sp-violet-rim)" />
+                <path d="M -88,38 L -94,-10 L -56,14 L -74,-1 Z" fill="url(#sp-violet-wing)" />
+                <path d="M -88,38 L -94,-10 L -88,-2 L -83,29 Z" fill="url(#sp-violet-rim)" />
+              </g>
+              <g class="emblem-blades">
+                <path d="M -5,-4 Q -46,-12 -93,-20 L -75,-62 L -41,-87 Q -24,-44 -5,-4 Z" fill="url(#sp-blade-light)" />
+                <path d="M -5,-4 Q -46,-12 -93,-20 L -83,-14 Q -42,-7 -5,-4 Z" fill="url(#sp-blade-shade)" />
+                <path d="M 4,-5 Q 24,-44 41,-87 L 75,-60 L 92,-24 Q 46,-16 4,-5 Z" fill="url(#sp-blade-light)" />
+                <path d="M 4,-5 Q 46,-16 92,-24 L 84,-17 Q 44,-10 4,-5 Z" fill="url(#sp-blade-shade)" />
+                <path d="M 5,4 Q 46,14 90,30 L 70,68 L 41,87 Q 25,44 5,4 Z" fill="url(#sp-blade-light)" />
+                <path d="M 5,4 Q 25,44 41,87 L 33,86 Q 18,45 5,4 Z" fill="url(#sp-blade-shade)" />
+                <path d="M -2,6 Q -5,48 -17,95 L -58,76 L -84,45 Q -38,24 -2,6 Z" fill="url(#sp-blade-light)" />
+                <path d="M -2,6 Q -38,24 -84,45 L -80,37 Q -38,18 -2,6 Z" fill="url(#sp-blade-shade)" />
+              </g>
+              <circle cx="0" cy="0" r="14" fill="url(#sp-core-glow)" />
+              <circle cx="0" cy="0" r="3.4" fill="#f3e8ff" />
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="splash-identity">
+        <p class="splash-wordmark" aria-label="TERRABYTE">
+          <span class="wordmark-visual" aria-hidden="true">
+            <span class="wm-char">T</span>
+            <span class="wm-char">E</span>
+            <span class="wm-char">R</span>
+            <span class="wm-char">R</span>
+            <span class="wm-char wm-char--chevron">
+              <svg viewBox="0 0 64 52" class="chevron-a-svg">
+                <defs>
+                  <linearGradient id="sp-chev-left" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#c084fc" />
+                    <stop offset="100%" stop-color="#7c3aed" />
+                  </linearGradient>
+                  <linearGradient id="sp-chev-right" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#9333ea" />
+                    <stop offset="100%" stop-color="#581c87" />
+                  </linearGradient>
+                </defs>
+                <polygon points="32,3 32,19 16,49 4,49" fill="url(#sp-chev-left)" />
+                <polygon points="32,3 60,49 48,49 32,19" fill="url(#sp-chev-right)" />
+              </svg>
+            </span>
+            <span class="wm-char">B</span>
+            <span class="wm-char">Y</span>
+            <span class="wm-char">T</span>
+            <span class="wm-char">E</span>
+          </span>
+        </p>
+
+        <p class="splash-tagline">BEYOND THE ORDINARY</p>
+
+        <div class="splash-progress-track" aria-hidden="true">
+          <div class="splash-progress-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" id="splash-skip-btn" class="splash-skip-btn">
+      <span>Skip Intro</span>
+      <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M7 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+  </div>
+
+  <a href="#hero-title" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- Ambient Topographic Wave Mesh (matching the contour ribbons across the presentation) -->
+  <canvas id="topo-canvas" class="topo-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-glow ambient-glow--top" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--bottom" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#hero" class="brand-link">
+        <svg class="brand-mark" viewBox="0 0 64 64" width="34" height="34" aria-hidden="true">
+          <defs>
+            <linearGradient id="nav-purple" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#c084fc" />
+              <stop offset="100%" stop-color="#6d28d9" />
+            </linearGradient>
+            <linearGradient id="nav-silver" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f8fafc" />
+              <stop offset="100%" stop-color="#94a3b8" />
+            </linearGradient>
+          </defs>
+          <circle cx="32" cy="32" r="23" fill="none" stroke="url(#nav-purple)" stroke-width="1.35" opacity="0.85" />
+          <polygon points="32,3 33.2,9 32,14 30.8,9" fill="#e9d5ff" />
+          <polygon points="3,32 9,30.8 14,32 9,33.2" fill="#e9d5ff" />
+          <polygon points="61,32 55,33.2 50,32 55,30.8" fill="#e9d5ff" />
+          <g transform="translate(32,32)">
+            <path d="M-7,-17 L7,-17 L2,-10 L-5,-15 Z" fill="url(#nav-purple)" />
+            <path d="M18,-4 L18,6 L10,2 L15,-2 Z" fill="url(#nav-purple)" />
+            <path d="M6,17 L-3,18 L0,11 L4,14 Z" fill="url(#nav-purple)" />
+            <path d="M-17,7 L-18,-3 L-11,0 L-14,5 Z" fill="url(#nav-purple)" />
+            <path d="M-1,-1 L-17,-4 L-14,-12 L-8,-16 Z" fill="url(#nav-silver)" />
+            <path d="M1,-1 L8,-16 L14,-11 L17,-5 Z" fill="url(#nav-silver)" />
+            <path d="M1,1 L17,6 L12,13 L7,16 Z" fill="url(#nav-silver)" />
+            <path d="M-1,1 L-3,18 L-11,14 L-15,9 Z" fill="url(#nav-silver)" />
+            <circle cx="0" cy="0" r="1.6" fill="#f3e8ff" />
+          </g>
+        </svg>
+        <span class="brand-text">TERRABYTE</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link" data-section="about">Team</a></li>
+          <li><a href="#team" class="nav-link" data-section="team">Roster</a></li>
+          <li><a href="#strengths" class="nav-link" data-section="strengths">Strengths</a></li>
+          <li><a href="#closing" class="nav-link" data-section="closing">Outro</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="motion-toggle" class="motion-toggle">
+          <span class="motion-dot" aria-hidden="true"></span>
+          <span id="motion-toggle-label">Pause Motion</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section 1: Hero / Cover (Slide 1) -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-layout">
+        <div class="emblem-stage" aria-hidden="false">
+          <div class="emblem-halo" aria-hidden="true"></div>
+          <svg class="terabyte-emblem" viewBox="0 0 360 360" role="img">
+            <title>TERRABYTE Team 6 geometric metallic-silver and violet aperture emblem</title>
+            <defs>
+              <linearGradient id="ring-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#e9d5ff" stop-opacity="0.95" />
+                <stop offset="48%" stop-color="#9333ea" stop-opacity="0.82" />
+                <stop offset="85%" stop-color="#6d28d9" stop-opacity="0.45" />
+                <stop offset="100%" stop-color="#581c87" stop-opacity="0.22" />
+              </linearGradient>
+              <linearGradient id="blade-light" x1="12%" y1="8%" x2="88%" y2="92%">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="45%" stop-color="#dbe3ee" />
+                <stop offset="100%" stop-color="#94a3b8" />
+              </linearGradient>
+              <linearGradient id="blade-shade" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#cbd5e1" />
+                <stop offset="100%" stop-color="#64748b" />
+              </linearGradient>
+              <linearGradient id="violet-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#d8b4fe" />
+                <stop offset="50%" stop-color="#9333ea" />
+                <stop offset="100%" stop-color="#6d28d9" />
+              </linearGradient>
+              <linearGradient id="violet-wing" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#7e22ce" stop-opacity="0.92" />
+                <stop offset="65%" stop-color="#4c1d95" stop-opacity="0.72" />
+                <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0.25" />
+              </linearGradient>
+              <linearGradient id="flare-v" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#a855f7" stop-opacity="0" />
+                <stop offset="50%" stop-color="#f3e8ff" stop-opacity="1" />
+                <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+              </linearGradient>
+              <linearGradient id="flare-h" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#a855f7" stop-opacity="0" />
+                <stop offset="50%" stop-color="#f3e8ff" stop-opacity="1" />
+                <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+              </linearGradient>
+              <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="35%" stop-color="#d8b4fe" />
+                <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+              </radialGradient>
+              <filter id="violet-bloom" x="-35%" y="-35%" width="170%" height="170%">
+                <feGaussianBlur stdDeviation="3.5" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <!-- Subtle Dashed Outer Orbital Guide -->
+            <circle class="emblem-dashed-ring" cx="180" cy="180" r="134" fill="none" stroke="#818cf8" stroke-width="0.75" stroke-dasharray="3 11" opacity="0.28" />
+
+            <!-- Outer Violet Ring & 3 Cardinal Star Flares (Top, Left, Right — open bottom above wordmark) -->
+            <g class="emblem-orbit">
+              <circle cx="180" cy="180" r="122" fill="none" stroke="url(#ring-grad)" stroke-width="1.8" />
+
+              <!-- Top (12 o'clock) Star Flare -->
+              <g class="emblem-flare">
+                <polygon points="180,18 182.2,54 180,98 177.8,54" fill="url(#flare-v)" filter="url(#violet-bloom)" />
+                <polygon points="154,58 180,56.2 206,58 180,59.8" fill="url(#flare-h)" filter="url(#violet-bloom)" />
+                <circle cx="180" cy="58" r="2.6" fill="#f3e8ff" />
+              </g>
+
+              <!-- Left (9 o'clock) Star Flare -->
+              <g class="emblem-flare">
+                <polygon points="6,180 54,177.8 110,180 54,182.2" fill="url(#flare-h)" filter="url(#violet-bloom)" />
+                <polygon points="58,164 59.6,180 58,196 56.4,180" fill="url(#flare-v)" filter="url(#violet-bloom)" />
+                <circle cx="58" cy="180" r="2.6" fill="#f3e8ff" />
+              </g>
+
+              <!-- Right (3 o'clock) Star Flare -->
+              <g class="emblem-flare">
+                <polygon points="250,180 306,177.8 354,180 306,182.2" fill="url(#flare-h)" filter="url(#violet-bloom)" />
+                <polygon points="302,164 303.6,180 302,196 300.4,180" fill="url(#flare-v)" filter="url(#violet-bloom)" />
+                <circle cx="302" cy="180" r="2.6" fill="#f3e8ff" />
+              </g>
+            </g>
+
+            <!-- 4-Blade Metallic Pinwheel & 4 Folded Violet Corner Brackets -->
+            <g transform="translate(180, 180)">
+              <g class="emblem-rotor">
+                <!-- 4 Folded Violet Outer Aperture Shards (Top, Right, Bottom, Left) -->
+                <g class="emblem-shards">
+                  <!-- Top (12:00) -->
+                  <path d="M -34,-91 L 34,-91 L 10,-58 L -6,-76 Z" fill="url(#violet-wing)" />
+                  <path d="M -34,-91 L 34,-91 L 24,-86 L -25,-86 Z" fill="url(#violet-rim)" />
+
+                  <!-- Right (3:00) -->
+                  <path d="M 93,-18 L 91,25 L 54,-6 L 74,10 Z" fill="url(#violet-wing)" />
+                  <path d="M 93,-18 L 91,25 L 86,16 L 87,-10 Z" fill="url(#violet-rim)" />
+
+                  <!-- Bottom (5:30) -->
+                  <path d="M 35,89 L -10,96 L 16,56 L 2,76 Z" fill="url(#violet-wing)" />
+                  <path d="M 35,89 L -10,96 L -1,90 L 26,84 Z" fill="url(#violet-rim)" />
+
+                  <!-- Left (8:20) -->
+                  <path d="M -88,38 L -94,-10 L -56,14 L -74,-1 Z" fill="url(#violet-wing)" />
+                  <path d="M -88,38 L -94,-10 L -88,-2 L -83,29 Z" fill="url(#violet-rim)" />
+                </g>
+
+                <!-- 4 Chiseled Silver Origami Pinwheel Blades -->
+                <g class="emblem-blades">
+                  <!-- Upper-Left Silver Kite (9:30 - 11:10) -->
+                  <path d="M -5,-4 Q -46,-12 -93,-20 L -75,-62 L -41,-87 Q -24,-44 -5,-4 Z" fill="url(#blade-light)" />
+                  <path d="M -5,-4 Q -46,-12 -93,-20 L -83,-14 Q -42,-7 -5,-4 Z" fill="url(#blade-shade)" />
+
+                  <!-- Upper-Right Silver Kite (12:50 - 2:25) -->
+                  <path d="M 4,-5 Q 24,-44 41,-87 L 75,-60 L 92,-24 Q 46,-16 4,-5 Z" fill="url(#blade-light)" />
+                  <path d="M 4,-5 Q 46,-16 92,-24 L 84,-17 Q 44,-10 4,-5 Z" fill="url(#blade-shade)" />
+
+                  <!-- Lower-Right Silver Kite (3:50 - 5:05) -->
+                  <path d="M 5,4 Q 46,14 90,30 L 70,68 L 41,87 Q 25,44 5,4 Z" fill="url(#blade-light)" />
+                  <path d="M 5,4 Q 25,44 41,87 L 33,86 Q 18,45 5,4 Z" fill="url(#blade-shade)" />
+
+                  <!-- Bottom-Left Silver Kite (6:20 - 7:55) -->
+                  <path d="M -2,6 Q -5,48 -17,95 L -58,76 L -84,45 Q -38,24 -2,6 Z" fill="url(#blade-light)" />
+                  <path d="M -2,6 Q -38,24 -84,45 L -80,37 Q -38,18 -2,6 Z" fill="url(#blade-shade)" />
+                </g>
+
+                <!-- Central Glowing Core -->
+                <circle cx="0" cy="0" r="14" fill="url(#core-glow)" />
+                <circle cx="0" cy="0" r="3.4" fill="#f3e8ff" />
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <h1 id="hero-title" tabindex="-1" class="hero-wordmark">
+          <span class="visually-hidden">TERRABYTE</span>
+          <span class="wordmark-visual" aria-hidden="true">
+            <span class="wm-char">T</span>
+            <span class="wm-char">E</span>
+            <span class="wm-char">R</span>
+            <span class="wm-char">R</span>
+            <span class="wm-char wm-char--chevron" aria-hidden="true">
+              <svg viewBox="0 0 64 52" class="chevron-a-svg">
+                <defs>
+                  <linearGradient id="chevron-left" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#c084fc" />
+                    <stop offset="100%" stop-color="#7c3aed" />
+                  </linearGradient>
+                  <linearGradient id="chevron-right" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#9333ea" />
+                    <stop offset="100%" stop-color="#581c87" />
+                  </linearGradient>
+                </defs>
+                <polygon points="32,3 32,19 16,49 4,49" fill="url(#chevron-left)" />
+                <polygon points="32,3 60,49 48,49 32,19" fill="url(#chevron-right)" />
+              </svg>
+            </span>
+            <span class="wm-char">B</span>
+            <span class="wm-char">Y</span>
+            <span class="wm-char">T</span>
+            <span class="wm-char">E</span>
+          </span>
+        </h1>
+
+        <div class="hero-tagline-row">
+          <span class="tagline-beam" aria-hidden="true"></span>
+          <p class="hero-tagline">BEYOND THE ORDINARY</p>
+          <span class="tagline-beam tagline-beam--right" aria-hidden="true"></span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#about" class="btn btn--primary">
+            <span>Meet Our Team</span>
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M4 10h12m-5-5 5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#team" class="btn btn--ghost">Explore All 7 Minds</a>
+        </div>
+
+        <a href="#about" class="scroll-cue">
+          <span class="scroll-cue-mouse" aria-hidden="true">
+            <span class="scroll-cue-wheel"></span>
+          </span>
+          <span>Scroll to explore</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Section 2: Meet Our Team (Slide 2) -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-header reveal-item">
+            <p class="eyebrow">TEAM 6 COLLECTIVE</p>
+            <h2 class="section-title">MEET OUR TEAM</h2>
+            <p class="section-subtitle">SEVEN MINDS. ONE VISION.</p>
+
+            <ul class="metric-chips" aria-label="Team highlights">
+              <li class="metric-chip">
+                <span class="metric-value">07</span>
+                <span class="metric-label">Individuals</span>
+              </li>
+              <li class="metric-chip">
+                <span class="metric-value">02</span>
+                <span class="metric-label">Captains</span>
+              </li>
+              <li class="metric-chip">
+                <span class="metric-value">04</span>
+                <span class="metric-label">Core Strengths</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="about-statement-card reveal-item" style="--stagger: 1">
+            <div class="card-sheen" aria-hidden="true"></div>
+            <p class="about-lead">
+              We are <strong>TERRABYTE</strong>, a team of seven individuals with different talents, ideas and ambitions.
+              United by teamwork, creativity and a passion for learning, we believe in growing together and achieving beyond expectations.
+            </p>
+            <div class="constellation-bar" aria-label="Quick jump to team members">
+              <span class="constellation-caption">Jump to member:</span>
+              <div class="constellation-links">
+                <a href="#member-sumanth" class="node-pill" data-member-jump="sumanth">Sumanth</a>
+                <a href="#member-nandhan" class="node-pill" data-member-jump="nandhan">Nandhan</a>
+                <a href="#member-duschith" class="node-pill" data-member-jump="duschith">K.R Duschith</a>
+                <a href="#member-abhitha" class="node-pill" data-member-jump="abhitha">Abhitha</a>
+                <a href="#member-meghana" class="node-pill" data-member-jump="meghana">Meghana BM</a>
+                <a href="#member-jeeva" class="node-pill" data-member-jump="jeeva">Jeeva</a>
+                <a href="#member-harish" class="node-pill" data-member-jump="harish">Harish M</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Cinematic Scroll-Driven Team Introduction (Slides 3 - 9) -->
+    <section id="team" class="team-showcase" aria-labelledby="team-intro-heading">
+      <div class="team-intro-prelude">
+        <div class="container team-intro-prelude-inner">
+          <p class="eyebrow">TEAM 6 · THE SEVEN MINDS</p>
+          <h2 id="team-intro-heading" class="section-title">BUILT BY SEVEN.</h2>
+          <p class="team-prelude-copy">
+            Scroll to step inside each member&rsquo;s story—from command leadership to engineering, design, and curiosity.
+          </p>
+          <div class="team-prelude-cue" aria-hidden="true">
+            <span class="prelude-line"></span>
+            <span class="prelude-label">SCROLL TO EXPLORE SEQUENCE</span>
+            <span class="prelude-line"></span>
+          </div>
+        </div>
+      </div>
+
+      <div id="team-stage-pin" class="team-stage-pin">
+        <div class="team-stage-backdrop" aria-hidden="true">
+          <div class="stage-ambient-glow"></div>
+          <div class="stage-studio-grid"></div>
+        </div>
+
+        <div id="team-live-region" class="visually-hidden" aria-live="polite"></div>
+
+        <div class="container team-stage-shell">
+          <div id="team-stage-viewport" class="team-stage-viewport">
+
+            <!-- 01. Captain Sumanth — Monumental Command Split Left -->
+            <article id="member-sumanth" class="member-stage" data-member-id="sumanth" data-variant="split-left" data-index="0" style="--member-accent: #a855f7; --member-accent-soft: rgba(168, 85, 247, 0.28);">
+              <span class="stage-bg-numeral" aria-hidden="true">01</span>
+              <div class="stage-portrait-wrap">
+                <figure class="stage-portrait stage-portrait--has-photo stage-portrait--sumanth">
+                  <div class="portrait-depth-bg" aria-hidden="true"></div>
+                  <div class="portrait-fallback" aria-hidden="true">
+                    <span class="portrait-fallback-ring"></span>
+                    <span class="portrait-fallback-initials">SU</span>
+                    <span class="portrait-fallback-label">CAPTAIN · 01</span>
+                  </div>
+                  <img
+                    src="assets/portraits/sumanth.jpg"
+                    alt="Sumanth, Captain"
+                    width="883"
+                    height="1024"
+                    class="portrait-photo"
+                    loading="eager"
+                    decoding="async"
+                  >
+                  <div class="portrait-light-sweep" aria-hidden="true"></div>
+                  <div class="portrait-depth-fg" aria-hidden="true">
+                    <span class="portrait-monogram">SUMANTH</span>
+                    <span class="portrait-plate-meta">CAPTAIN · 01</span>
+                  </div>
+                </figure>
+              </div>
+
+              <div class="stage-content">
+                <div class="stage-meta" data-stagger>
+                  <span class="stage-step">01 / 07</span>
+                  <span class="role-badge role-badge--captain">Captain</span>
+                </div>
+                <h3 class="stage-name" data-stagger>SUMANTH</h3>
+                <p class="stage-intro" data-stagger>
+                  Guiding TERRABYTE with confidence and responsibility, anchored by strong communication and steady discipline.
+                </p>
+
+                <div class="stage-details" data-stagger>
+                  <div class="stage-detail-block">
+                    <span class="field-label">Strength</span>
+                    <ul class="tag-list">
+                      <li class="tag-pill">Strong communication</li>
+                      <li class="tag-pill">Discipline</li>
+                    </ul>
+                  </div>
+                  <div class="stage-specs-grid">
+                    <div class="stage-spec-card">
+                      <span class="field-label">Why was he chosen?</span>
+                      <p class="field-text">Strong leadership qualities.</p>
+                    </div>
+                    <div class="stage-spec-card">
+                      <span class="field-label">Role</span>
+                      <p class="field-text">Guiding the team with confidence and responsibility.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="stage-actions" data-stagger>
+                  <button type="button" class="inspect-btn" data-open-member="sumanth" aria-label="Inspect Sumanth profile">
+                    <span>Open Full Profile</span>
+                    <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M7 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 02. Vice-Captain Nandhan — Reversed Wide Viewfinder Cinema -->
+            <article id="member-nandhan" class="member-stage" data-member-id="nandhan" data-variant="split-right" data-index="1" style="--member-accent: #60a5fa; --member-accent-soft: rgba(96, 165, 250, 0.26);">
+              <span class="stage-bg-numeral" aria-hidden="true">02</span>
+              <div class="stage-portrait-wrap">
+                <figure class="stage-portrait stage-portrait--has-photo stage-portrait--nandhan">
+                  <div class="portrait-depth-bg" aria-hidden="true"></div>
+                  <div class="portrait-fallback" aria-hidden="true">
+                    <span class="portrait-fallback-ring"></span>
+                    <span class="portrait-fallback-initials">NA</span>
+                    <span class="portrait-fallback-label">VICE-CAPTAIN · 02</span>
+                  </div>
+                  <img
+                    src="assets/portraits/nandhan.jpg"
+                    alt="Nandhan, Vice-Captain"
+                    width="798"
+                    height="1024"
+                    class="portrait-photo"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <div class="portrait-light-sweep" aria-hidden="true"></div>
+                  <div class="portrait-depth-fg" aria-hidden="true">
+                    <span class="portrait-monogram">NANDHAN</span>
+                    <span class="portrait-plate-meta">VICE-CAPTAIN · 02</span>
+                  </div>
+                </figure>
+              </div>
+
+              <div class="stage-content">
+                <div class="stage-meta" data-stagger>
+                  <span class="stage-step">02 / 07</span>
+                  <span class="role-badge role-badge--vice">Vice-Captain</span>
+                </div>
+                <h3 class="stage-name" data-stagger>NANDHAN</h3>
+                <p class="stage-intro" data-stagger>
+                  Combining a photographer&rsquo;s eye with logical thinking as a responsible, supportive, and team-oriented leader.
+                </p>
+
+                <div class="stage-details" data-stagger>
+                  <div class="stage-detail-block">
+                    <span class="field-label">Strength</span>
+                    <ul class="tag-list">
+                      <li class="tag-pill">Photography</li>
+                      <li class="tag-pill">Logical Thinking</li>
+                    </ul>
+                  </div>
+                  <div class="stage-specs-grid">
+                    <div class="stage-spec-card">
+                      <span class="field-label">Why was he chosen?</span>
+                      <p class="field-text">Responsible, supportive and team-oriented.</p>
+                    </div>
+                    <div class="stage-spec-card">
+                      <span class="field-label">Aim</span>
+                      <p class="field-text">Become a better leader and improve communication skills.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="stage-actions" data-stagger>
+                  <button type="button" class="inspect-btn" data-open-member="nandhan" aria-label="Inspect Nandhan profile">
+                    <span>Open Full Profile</span>
+                    <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M7 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 03. K.R Duschith — 3-Column Apple Vision Centerpiece Monolith -->
+            <article id="member-duschith" class="member-stage" data-member-id="duschith" data-variant="monolith" data-index="2" style="--member-accent: #818cf8; --member-accent-soft: rgba(129, 140, 248, 0.28);">
+              <span class="stage-bg-numeral" aria-hidden="true">03</span>
+              <div class="stage-lead-col">
+                <div class="stage-meta" data-stagger>
+                  <span class="stage-step">03 / 07</span>
+                  <span class="role-badge">Team Member</span>
+                </div>
+                <h3 class="stage-name" data-stagger>K.R DUSCHITH</h3>
+                <p class="stage-intro" data-stagger>
+                  Merging vibe-coding, drawing, and gaming while crafting local-first personal AI software and preparing for cybersecurity.
+                </p>
+                <div class="stage-detail-block" data-stagger>
+                  <span class="field-label">Strength</span>
+                  <ul class="tag-list">
+                    <li class="tag-pill">Vibe-Coding</li>
+                    <li class="tag-pill">Drawing</li>
+                    <li class="tag-pill">Gaming</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="stage-portrait-wrap">
+                <figure class="stage-portrait stage-portrait--has-photo stage-portrait--duschith">
+                  <div class="portrait-depth-bg" aria-hidden="true"></div>
+                  <div class="portrait-fallback" aria-hidden="true">
+                    <span class="portrait-fallback-ring"></span>
+                    <span class="portrait-fallback-initials">KD</span>
+                    <span class="portrait-fallback-label">MEMBER · 03</span>
+                  </div>
+                  <img
+                    src="assets/portraits/duschith.jpg"
+                    alt="K.R Duschith, Team Member"
+                    width="768"
+                    height="1024"
+                    class="portrait-photo"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <div class="portrait-light-sweep" aria-hidden="true"></div>
+                  <div class="portrait-depth-fg" aria-hidden="true">
+                    <span class="portrait-monogram">K.R DUSCHITH</span>
+                    <span class="portrait-plate-meta">MEMBER · 03</span>
+                  </div>
+                </figure>
+              </div>
+
+              <div class="stage-spec-col">
+                <div class="stage-spec-card stage-spec-card--accent" data-stagger>
+                  <span class="field-label">Current Projects</span>
+                  <p class="field-text">Project BEI – A Local-First Personal AI Assistant.</p>
+                </div>
+                <div class="stage-spec-card" data-stagger>
+                  <span class="field-label">Aim</span>
+                  <p class="field-text">Build a career in Cybersecurity.</p>
+                </div>
+                <div class="stage-actions" data-stagger>
+                  <button type="button" class="inspect-btn" data-open-member="duschith" aria-label="Inspect K.R Duschith profile">
+                    <span>Open Full Profile</span>
+                    <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M7 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 04. Abhitha — Full-Height Glass Backdrop + Overlapping Editorial Card -->
+            <article id="member-abhitha" class="member-stage" data-member-id="abhitha" data-variant="offset" data-index="3" style="--member-accent: #cbd5e1; --member-accent-soft: rgba(203, 213, 225, 0.24);">
+              <span class="stage-bg-numeral" aria-hidden="true">04</span>
+              <div class="stage-portrait-wrap">
+                <figure class="stage-portrait stage-portrait--has-photo stage-portrait--abhitha">
+                  <div class="portrait-depth-bg" aria-hidden="true"></div>
+                  <div class="portrait-fallback" aria-hidden="true">
+                    <span class="portrait-fallback-ring"></span>
+                    <span class="portrait-fallback-initials">AB</span>
+                    <span class="portrait-fallback-label">MEMBER · 04</span>
+                  </div>
+                  <img
+                    src="assets/portraits/abhitha.jpg"
+                    alt="Abhitha, Team Member"
+                    width="820"
+                    height="1024"
+                    class="portrait-photo"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <div class="portrait-light-sweep" aria-hidden="true"></div>
+                  <div class="portrait-depth-fg" aria-hidden="true">
+                    <span class="portrait-monogram">ABHITHA</span>
+                    <span class="portrait-plate-meta">TEAM MEMBER · 04</span>
+                  </div>
+                </figure>
+              </div>
+
+              <div class="stage-content stage-content--overlap">
+                <div class="stage-meta" data-stagger>
+                  <span class="stage-step">04 / 07</span>
+                  <span class="role-badge">Team Member</span>
+                </div>
+                <h3 class="stage-name" data-stagger>ABHITHA</h3>
+                <p class="stage-intro" data-stagger>
+                  A dedicated analytical thinker and quick learner who steps up with initiative, responsibility, and fast adaptability.
+                </p>
+
+                <div class="stage-details" data-stagger>
+                  <div class="stage-detail-block">
+                    <span class="field-label">Strength</span>
+                    <ul class="tag-list">
+                      <li class="tag-pill">Quick Learner</li>
+                      <li class="tag-pill">Dedicated</li>
+                      <li class="tag-pill">Analytical Thinker</li>
+                    </ul>
+                  </div>
+                  <div class="stage-specs-grid">
+                    <div class="stage-spec-card">
+                      <span class="field-label">Why was she chosen?</span>
+                      <p class="field-text">Team player, takes initiative and responsibility, adapts quickly.</p>
+                    </div>
+                    <div class="stage-spec-card">
+                      <span class="field-label">Aim</span>
+                      <p class="field-text">Develop leadership qualities and strengthen communication skills.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="stage-actions" data-stagger>
+                  <button type="button" class="inspect-btn" data-open-member="abhitha" aria-label="Inspect Abhitha profile">
+                    <span>Open Full Profile</span>
+                    <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M7 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 05. Meghana BM — Editorial Pull-Quote Left + Sculpted Arch Portrait Right -->
+            <article id="member-meghana" class="member-stage" data-member-id="meghana" data-variant="horizon" data-index="4" style="--member-accent: #c084fc; --member-accent-soft: rgba(192, 132, 252, 0.28);">
+              <span class="stage-bg-numeral" aria-hidden="true">05</span>
+              <div class="stage-portrait-wrap">
+                <figure class="stage-portrait stage-portrait--has-photo stage-portrait--meghana">
+                  <div class="portrait-depth-bg" aria-hidden="true"></div>
+                  <div class="portrait-fallback" aria-hidden="true">
+                    <span class="portrait-fallback-ring"></span>
+                    <span class="portrait-fallback-initials">MB</span>
+                    <span class="portrait-fallback-label">MEMBER · 05</span>
+                  </div>
+                  <img
+                    src="assets/portraits/meghana.jpg"
+                    alt="Meghana BM, Team Member"
+                    width="778"
+                    height="1024"
+                    class="portrait-photo"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <div class="portrait-light-sweep" aria-hidden="true"></div>
+                  <div class="portrait-depth-fg" aria-hidden="true">
+                    <span class="portrait-monogram">MEGHANA BM</span>
+                    <span class="portrait-plate-meta">MEMBER · 05</span>
+                  </div>
+                </figure>
+              </div>
+
+              <div class="stage-content">
+                <div class="stage-meta" data-stagger>
+                  <span class="stage-step">05 / 07</span>
+                  <span class="role-badge">Team Member</span>
+                </div>
+                <h3 class="stage-name" data-stagger>MEGHANA BM</h3>
+                <p class="stage-intro" data-stagger>
+                  &ldquo;Smart ideas, clear communication and teamwork.&rdquo; Bringing creativity, warmth, and determination to make her family proud.
+                </p>
+
+                <div class="stage-details" data-stagger>
+                  <div class="stage-detail-block">
+                    <span class="field-label">Strength</span>
+                    <ul class="tag-list">
+                      <li class="tag-pill">Cooking</li>
+                    </ul>
+                  </div>
+                  <div class="stage-specs-grid">
+                    <div class="stage-spec-card">
+                      <span class="field-label">Why was she chosen?</span>
+                      <p class="field-text">Smart ideas, clear communication and teamwork.</p>
+                    </div>
+                    <div class="stage-spec-card">
+                      <span class="field-label">Aim</span>
+                      <p class="field-text">Make her family proud and get a good job.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="stage-actions" data-stagger>
+                  <button type="button" class="inspect-btn" data-open-member="meghana" aria-label="Inspect Meghana BM profile">
+                    <span>Open Full Profile</span>
+                    <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M7 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 06. Jeeva — Kinetic Two-Tier Portrait & Spec Showcase -->
+            <article id="member-jeeva" class="member-stage" data-member-id="jeeva" data-variant="kinetic" data-index="5" style="--member-accent: #3b82f6; --member-accent-soft: rgba(59, 130, 246, 0.28);">
+              <span class="stage-bg-numeral" aria-hidden="true">06</span>
+
+              <div class="stage-kinetic-top">
+                <!-- Left: Identity & Introduction -->
+                <div class="stage-panoramic-lead">
+                  <div class="stage-meta" data-stagger>
+                    <span class="stage-step">06 / 07</span>
+                    <span class="role-badge">Team Member</span>
+                  </div>
+                  <h3 class="stage-name" data-stagger>JEEVA</h3>
+                  <p class="stage-intro" data-stagger>
+                    A self-motivated quick learner who takes ownership, collaborates naturally, and chases the open road toward success.
+                  </p>
+                </div>
+
+                <!-- Right: Jeeva's Portrait Photo -->
+                <div class="stage-portrait-wrap">
+                  <figure class="stage-portrait stage-portrait--has-photo stage-portrait--jeeva">
+                    <div class="portrait-depth-bg" aria-hidden="true"></div>
+                    <div class="portrait-fallback" aria-hidden="true">
+                      <span class="portrait-fallback-ring"></span>
+                      <span class="portrait-fallback-initials">JE</span>
+                      <span class="portrait-fallback-label">MEMBER · 06</span>
+                    </div>
+                    <img
+                      src="assets/portraits/jeeva.jpg"
+                      alt="Jeeva, Team Member"
+                      width="696"
+                      height="1024"
+                      class="portrait-photo"
+                      loading="lazy"
+                      decoding="async"
+                    >
+                    <div class="portrait-light-sweep" aria-hidden="true"></div>
+                    <div class="portrait-depth-fg" aria-hidden="true">
+                      <span class="portrait-monogram">JEEVA</span>
+                      <span class="portrait-plate-meta">TEAM MEMBER · 06</span>
+                    </div>
+                  </figure>
+                </div>
+              </div>
+
+              <div class="stage-panoramic-specs">
+                <div class="stage-detail-block" data-stagger>
+                  <span class="field-label">Strength</span>
+                  <ul class="tag-list">
+                    <li class="tag-pill">Self-motivated</li>
+                    <li class="tag-pill">Quick learner</li>
+                  </ul>
+                </div>
+                <div class="stage-specs-grid" data-stagger>
+                  <div class="stage-spec-card">
+                    <span class="field-label">Why was he chosen?</span>
+                    <p class="field-text">Takes responsibility and works well with the team.</p>
+                  </div>
+                  <div class="stage-spec-card">
+                    <span class="field-label">Aim</span>
+                    <p class="field-text">To become a rider and a successful person.</p>
+                  </div>
+                </div>
+                <div class="stage-actions" data-stagger>
+                  <button type="button" class="inspect-btn" data-open-member="jeeva" aria-label="Inspect Jeeva profile">
+                    <span>Open Full Profile</span>
+                    <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M7 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 07. Harish M — Circular Spotlight Portal Finale -->
+            <article id="member-harish" class="member-stage" data-member-id="harish" data-variant="finale" data-index="6" style="--member-accent: #93c5fd; --member-accent-soft: rgba(147, 197, 253, 0.28);">
+              <span class="stage-bg-numeral" aria-hidden="true">07</span>
+              <div class="stage-portrait-wrap">
+                <figure class="stage-portrait stage-portrait--has-photo stage-portrait--harish">
+                  <div class="portrait-depth-bg" aria-hidden="true"></div>
+                  <div class="portrait-fallback" aria-hidden="true">
+                    <span class="portrait-fallback-ring"></span>
+                    <span class="portrait-fallback-initials">HM</span>
+                    <span class="portrait-fallback-label">MEMBER · 07</span>
+                  </div>
+                  <img
+                    src="assets/portraits/harish.jpg"
+                    alt="Harish M, Team Member"
+                    width="887"
+                    height="1024"
+                    class="portrait-photo"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <div class="portrait-light-sweep" aria-hidden="true"></div>
+                  <div class="portrait-depth-fg" aria-hidden="true">
+                    <span class="portrait-monogram">HARISH M</span>
+                    <span class="portrait-plate-meta">MEMBER · 07</span>
+                  </div>
+                </figure>
+              </div>
+
+              <div class="stage-content">
+                <div class="stage-meta" data-stagger>
+                  <span class="stage-step">07 / 07</span>
+                  <span class="role-badge">Team Member</span>
+                </div>
+                <h3 class="stage-name" data-stagger>HARISH M</h3>
+                <p class="stage-intro" data-stagger>
+                  Fueled by curiosity to explore and learn, embracing every challenge with dedication to build leadership and confidence.
+                </p>
+
+                <div class="stage-details" data-stagger>
+                  <div class="stage-detail-block">
+                    <span class="field-label">Strength</span>
+                    <ul class="tag-list">
+                      <li class="tag-pill">Curiosity to explore and learn</li>
+                      <li class="tag-pill">Self-motivated</li>
+                      <li class="tag-pill">Dedicated</li>
+                    </ul>
+                  </div>
+                  <div class="stage-specs-grid">
+                    <div class="stage-spec-card">
+                      <span class="field-label">Why was he chosen?</span>
+                      <p class="field-text">Takes responsibility, accepts challenges and works towards improvement.</p>
+                    </div>
+                    <div class="stage-spec-card">
+                      <span class="field-label">Aim</span>
+                      <p class="field-text">Develop leadership qualities and build confidence.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="stage-actions" data-stagger>
+                  <button type="button" class="inspect-btn" data-open-member="harish" aria-label="Inspect Harish M profile">
+                    <span>Open Full Profile</span>
+                    <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M7 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </button>
+                  <a href="#strengths" class="btn btn--ghost btn--sm">Continue to Strengths &darr;</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Subtle Apple-Style Floating Progress Indicator HUD -->
+          <div id="team-hud" class="team-hud" aria-label="Team member sequence progress">
+            <div class="hud-readout">
+              <span id="hud-counter" class="hud-counter">01 / 07</span>
+              <span id="hud-active-name" class="hud-active-name">SUMANTH</span>
+            </div>
+
+            <div class="hud-track-wrap" aria-hidden="true">
+              <div id="hud-progress-fill" class="hud-progress-fill"></div>
+            </div>
+
+            <ol class="hud-steps">
+              <li><button type="button" class="hud-step-btn is-active" data-hud-index="0" aria-current="step" aria-label="Jump to member 1: Sumanth">01</button></li>
+              <li><button type="button" class="hud-step-btn" data-hud-index="1" aria-label="Jump to member 2: Nandhan">02</button></li>
+              <li><button type="button" class="hud-step-btn" data-hud-index="2" aria-label="Jump to member 3: K.R Duschith">03</button></li>
+              <li><button type="button" class="hud-step-btn" data-hud-index="3" aria-label="Jump to member 4: Abhitha">04</button></li>
+              <li><button type="button" class="hud-step-btn" data-hud-index="4" aria-label="Jump to member 5: Meghana BM">05</button></li>
+              <li><button type="button" class="hud-step-btn" data-hud-index="5" aria-label="Jump to member 6: Jeeva">06</button></li>
+              <li><button type="button" class="hud-step-btn" data-hud-index="6" aria-label="Jump to member 7: Harish M">07</button></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Our Strengths (Slide 10) -->
+    <section id="strengths" class="section strengths-section">
+      <div class="container">
+        <div class="strengths-head reveal-item">
+          <p class="eyebrow">COLLECTIVE EDGE</p>
+          <h2 class="section-title">OUR STRENGTHS</h2>
+          <p class="section-subtitle">WHAT MAKES US DIFFERENT?</p>
+        </div>
+
+        <div class="strengths-grid">
+          <article class="pillar-card reveal-item" style="--stagger: 0">
+            <div class="card-sheen" aria-hidden="true"></div>
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="16" cy="9" r="4" />
+                <circle cx="7" cy="14" r="3" />
+                <circle cx="25" cy="14" r="3" />
+                <path d="M9.5 26c0-3.5 2.9-6 6.5-6s6.5 2.5 6.5 6" stroke-linecap="round" />
+                <path d="M2 25c0-2.5 2-4.5 4.8-4.5" stroke-linecap="round" />
+                <path d="M30 25c0-2.5-2-4.5-4.8-4.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="pillar-title">Teamwork</h3>
+            <p class="pillar-desc">Seven individuals supporting one another, combining diverse talents to achieve beyond expectations.</p>
+          </article>
+
+          <article class="pillar-card reveal-item" style="--stagger: 1">
+            <div class="card-sheen" aria-hidden="true"></div>
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M16 4l3.5 7 7.5 1.1-5.5 5.3 1.3 7.6L16 21.4 9.2 25l1.3-7.6L5 12.1l7.5-1.1L16 4z" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="pillar-title">Leadership</h3>
+            <p class="pillar-desc">Guiding with confidence, discipline, responsibility, and clear communication across every goal.</p>
+          </article>
+
+          <article class="pillar-card reveal-item" style="--stagger: 2">
+            <div class="card-sheen" aria-hidden="true"></div>
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M16 4a8 8 0 0 0-5 14.2V21a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-2.8A8 8 0 0 0 16 4z" />
+                <path d="M13 27h6" stroke-linecap="round" />
+                <path d="M16 1v1.5M26 6l-1.2 1.2M6 6l1.2 1.2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 class="pillar-title">Creativity</h3>
+            <p class="pillar-desc">Smart ideas, original perspectives, and curiosity to explore beyond conventional approaches.</p>
+          </article>
+
+          <article class="pillar-card reveal-item" style="--stagger: 3">
+            <div class="card-sheen" aria-hidden="true"></div>
+            <div class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M13 5h6v4a2 2 0 1 0 3 2v5h-4a2 2 0 1 1-4 0h-4v-5a2 2 0 1 0 3-2V5z" stroke-linejoin="round" />
+                <rect x="6" y="16" width="20" height="10" rx="2" />
+              </svg>
+            </div>
+            <h3 class="pillar-title">Problem-Solving</h3>
+            <p class="pillar-desc">Logical thinking, analytical focus, and dedication to turning challenges into steady progress.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Thank You / Closing (Slide 11) -->
+    <section id="closing" class="section closing-section">
+      <div class="container closing-box reveal-item">
+        <div class="closing-orb" aria-hidden="true"></div>
+        <div class="closing-crest" aria-hidden="true">
+          <svg class="closing-emblem" viewBox="0 0 120 120" width="76" height="76">
+            <defs>
+              <linearGradient id="close-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#e9d5ff" stop-opacity="0.9" />
+                <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.7" />
+                <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.35" />
+              </linearGradient>
+              <linearGradient id="close-blade" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f8fafc" />
+                <stop offset="100%" stop-color="#94a3b8" />
+              </linearGradient>
+            </defs>
+            <circle cx="60" cy="60" r="46" fill="none" stroke="url(#close-ring)" stroke-width="1.4" />
+            <circle cx="60" cy="60" r="53" fill="none" stroke="#93c5fd" stroke-width="0.75" stroke-dasharray="2.5 8" opacity="0.35" />
+            <g transform="translate(60,60)">
+              <path d="M-3,-2 L-30,-8 L-24,-22 L-13,-30 Z" fill="url(#close-blade)" opacity="0.95" />
+              <path d="M2,-3 L13,-30 L24,-21 L30,-8 Z" fill="url(#close-blade)" opacity="0.9" />
+              <path d="M3,2 L30,9 L22,23 L13,29 Z" fill="url(#close-blade)" opacity="0.95" />
+              <path d="M-1,3 L-6,31 L-20,25 L-28,14 Z" fill="url(#close-blade)" opacity="0.9" />
+              <path d="M-11,-32 L11,-32 L4,-21 L-2,-27 Z" fill="#a855f7" opacity="0.85" />
+              <path d="M32,-6 L31,9 L19,-2 L26,4 Z" fill="#a855f7" opacity="0.85" />
+              <path d="M12,30 L-3,33 L6,20 L1,26 Z" fill="#60a5fa" opacity="0.8" />
+              <path d="M-30,13 L-32,-4 L-19,5 L-25,-1 Z" fill="#60a5fa" opacity="0.8" />
+              <circle cx="0" cy="0" r="4" fill="#f3e8ff" />
+            </g>
+          </svg>
+        </div>
+
+        <p class="eyebrow">TEAM 6 &middot; TERRABYTE</p>
+        <h2 class="closing-title">THANK YOU</h2>
+
+        <div class="closing-tagline-row">
+          <span class="tagline-beam" aria-hidden="true"></span>
+          <p class="closing-subtitle">Seven Minds. One Vision. Beyond the Ordinary.</p>
+          <span class="tagline-beam tagline-beam--right" aria-hidden="true"></span>
+        </div>
+
+        <div class="closing-actions">
+          <a href="#hero" class="btn btn--primary">
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M10 15V5m-5 5 5-5 5 5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Back to Top</span>
+          </a>
+          <button type="button" id="open-deck-btn" class="btn btn--ghost">Open Member Deck</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">TERRABYTE &middot; Beyond the Ordinary</p>
+      <p class="footer-meta">Team 6 Showcase &middot; Sumanth, Nandhan, K.R Duschith, Abhitha, Meghana BM, Jeeva, Harish M</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Member Spotlight Modal (Native <dialog> with smooth entry & exit transitions) -->
+  <dialog id="member-dialog" class="member-dialog" aria-labelledby="dialog-member-name">
+    <div class="dialog-surface">
+      <div class="dialog-header">
+        <span id="dialog-member-badge" class="role-badge">Team Member</span>
+        <button type="button" id="dialog-close-btn" class="dialog-close-btn" aria-label="Close member spotlight">
+          <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M5 5l10 10M15 5L5 15" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="dialog-body" class="dialog-body">
+        <div class="dialog-identity">
+          <span id="dialog-member-avatar" class="member-avatar member-avatar--lg" aria-hidden="true">SU</span>
+          <div>
+            <p id="dialog-member-number" class="dialog-step">MEMBER 01 OF 07</p>
+            <h1 id="dialog-member-name" class="dialog-name">SUMANTH</h1>
+          </div>
+        </div>
+
+        <div class="dialog-fields">
+          <div class="dialog-field">
+            <span class="field-label">Strength</span>
+            <ul id="dialog-member-strengths" class="tag-list"></ul>
+          </div>
+
+          <div class="dialog-field">
+            <span id="dialog-detail-label" class="field-label">Why chosen?</span>
+            <p id="dialog-detail-text" class="dialog-text"></p>
+          </div>
+
+          <div class="dialog-field">
+            <span id="dialog-goal-label" class="field-label">Aim</span>
+            <p id="dialog-goal-text" class="dialog-text"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dialog-nav">
+        <button type="button" id="dialog-prev-btn" class="btn btn--ghost btn--sm">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M13 5l-5 5 5 5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Previous</span>
+        </button>
+        <button type="button" id="dialog-next-btn" class="btn btn--primary btn--sm">
+          <span>Next Member</span>
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M7 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
