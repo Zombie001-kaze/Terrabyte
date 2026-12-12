@@ -543,6 +543,159 @@ function initAmbientGlowTimeline() {
 }
 
 /* -------------------------------------------------------------------------
+   6b. Final Collaboration & Thank You Timeline (GSAP + ScrollTrigger)
+   ------------------------------------------------------------------------- */
+function initClosingTimeline() {
+  const section = document.getElementById('closing');
+  if (!section || !window.gsap || !window.ScrollTrigger) return { setPaused: () => {} };
+
+  const { gsap, ScrollTrigger } = window;
+  gsap.registerPlugin(ScrollTrigger);
+
+  const eyebrow = section.querySelector('[data-closing-step="eyebrow"]');
+  const heading = section.querySelector('[data-closing-step="heading"]');
+  const lead = section.querySelector('[data-closing-step="lead"]');
+  const leftCard = section.querySelector('[data-closing-step="left"]');
+  const rightCard = section.querySelector('[data-closing-step="right"]');
+  const crossNode = section.querySelector('[data-closing-step="cross"]');
+  const leftLine = section.querySelector('[data-closing-line="left"]');
+  const rightLine = section.querySelector('[data-closing-line="right"]');
+  const thanksTitle = section.querySelector('[data-closing-step="thanks-title"]');
+  const thanksCopy = section.querySelector('[data-closing-step="thanks-copy"]');
+  const actions = section.querySelector('[data-closing-step="actions"]');
+  const signature = section.querySelector('[data-closing-step="signature"]');
+  const allTargets = [
+    eyebrow,
+    heading,
+    lead,
+    leftCard,
+    rightCard,
+    crossNode,
+    leftLine,
+    rightLine,
+    thanksTitle,
+    thanksCopy,
+    actions,
+    signature,
+  ].filter(Boolean);
+
+  let closingTl = null;
+  let closingTrigger = null;
+
+  function clearInline() {
+    gsap.set(allTargets, { clearProps: 'opacity,transform,scale,scaleX,scaleY,x,y' });
+  }
+
+  function destroyTimeline() {
+    if (closingTrigger) {
+      closingTrigger.kill();
+      closingTrigger = null;
+    }
+    if (closingTl) {
+      closingTl.kill();
+      closingTl = null;
+    }
+    clearInline();
+  }
+
+  function mountClosingTimeline() {
+    destroyTimeline();
+    if (reducedMotionQuery.matches || isMotionPaused) return;
+
+    const isWide = window.matchMedia('(min-width: 44rem)').matches;
+    closingTl = gsap.timeline({ paused: true });
+
+    // 1-2: Intro eyebrow & main heading reveal
+    if (eyebrow) {
+      closingTl.fromTo(eyebrow, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power2.out' }, 0);
+    }
+    if (heading) {
+      closingTl.fromTo(heading, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.72, ease: 'power3.out' }, 0.08);
+    }
+    if (lead) {
+      closingTl.fromTo(lead, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.6, ease: 'power2.out' }, 0.22);
+    }
+
+    // 3: TERRABYTE identity reveals (Left)
+    if (leftCard) {
+      closingTl.fromTo(
+        leftCard,
+        { opacity: 0, x: isWide ? -20 : 0, y: isWide ? 8 : 16, scale: 0.97 },
+        { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.62, ease: 'power3.out' },
+        0.38,
+      );
+    }
+
+    // 4: Host team identity reveals (Right)
+    if (rightCard) {
+      closingTl.fromTo(
+        rightCard,
+        { opacity: 0, x: isWide ? 20 : 0, y: isWide ? 8 : 16, scale: 0.97 },
+        { opacity: 1, x: 0, y: 0, scale: 1, duration: 0.62, ease: 'power3.out' },
+        0.54,
+      );
+    }
+
+    // 5: Connecting hairlines & central symbol animate between teams
+    const lineScaleProp = isWide ? 'scaleX' : 'scaleY';
+    if (leftLine) {
+      closingTl.fromTo(leftLine, { [lineScaleProp]: 0, opacity: 0 }, { [lineScaleProp]: 1, opacity: 1, duration: 0.44, ease: 'power2.out' }, 0.66);
+    }
+    if (rightLine) {
+      closingTl.fromTo(rightLine, { [lineScaleProp]: 0, opacity: 0 }, { [lineScaleProp]: 1, opacity: 1, duration: 0.44, ease: 'power2.out' }, 0.66);
+    }
+    if (crossNode) {
+      closingTl.fromTo(crossNode, { scale: 0.72, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.38, ease: 'power2.out' }, 0.72);
+    }
+
+    // 6: Final THANK YOU message & signature
+    if (thanksTitle) {
+      closingTl.fromTo(thanksTitle, { opacity: 0, scale: 0.94, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.62, ease: 'power3.out' }, 0.88);
+    }
+    if (thanksCopy) {
+      closingTl.fromTo(thanksCopy, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power2.out' }, 1.0);
+    }
+    if (actions) {
+      closingTl.fromTo(actions, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.48, ease: 'power2.out' }, 1.1);
+    }
+    if (signature) {
+      closingTl.fromTo(signature, { opacity: 0 }, { opacity: 1, duration: 0.42, ease: 'power1.out' }, 1.2);
+    }
+
+    closingTrigger = ScrollTrigger.create({
+      trigger: section,
+      start: 'top 76%',
+      end: 'bottom top',
+      onEnter: () => closingTl?.play(),
+      onLeave: () => closingTl?.progress(1),
+      onEnterBack: () => closingTl?.progress(1),
+      onLeaveBack: () => closingTl?.reverse(),
+    });
+  }
+
+  const closingWideQuery = window.matchMedia('(min-width: 44rem)');
+  closingWideQuery.addEventListener('change', () => {
+    if (!isMotionPaused && !reducedMotionQuery.matches) {
+      mountClosingTimeline();
+      window.ScrollTrigger?.refresh();
+    }
+  });
+
+  mountClosingTimeline();
+
+  return {
+    setPaused(paused) {
+      if (paused) {
+        destroyTimeline();
+      } else {
+        mountClosingTimeline();
+        window.ScrollTrigger?.refresh();
+      }
+    },
+  };
+}
+
+/* -------------------------------------------------------------------------
    7. Cinematic Scroll-Driven Team Introduction (GSAP + ScrollTrigger)
    ------------------------------------------------------------------------- */
 function initCinematicTeamShowcase() {
@@ -1589,8 +1742,9 @@ initScrollFallbacks();
 initScrollSpy();
 initPointerSheen();
 const ambientController = initAmbientGlowTimeline();
+const closingController = initClosingTimeline();
 const showcaseController = initCinematicTeamShowcase();
-initMotionToggle([canvasController, ambientController, showcaseController]);
+initMotionToggle([canvasController, ambientController, closingController, showcaseController]);
 initMemberDialog();
 initSmoothAnchorNavigation();
 initSplashIntro();
