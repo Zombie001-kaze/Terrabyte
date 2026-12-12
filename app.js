@@ -169,7 +169,7 @@ function initTopoCanvas() {
     for (let r = 0; r < rings; r++) {
       const ratio = r / rings;
       const radius = baseRadius * (0.16 + ratio * 0.92);
-      const alpha = 0.042 + Math.sin(ratio * Math.PI) * 0.135;
+      const alpha = 0.02 + Math.sin(ratio * Math.PI) * 0.065;
       const amp1 = 18 + ratio * 36;
       const amp2 = 12 + ratio * 22;
       const phase1 = phase + ratio * 2.4;
@@ -207,14 +207,14 @@ function initTopoCanvas() {
     const scaleBase = Math.max(220, minDim * 0.44);
     const ringCount = width < 768 ? 18 : 24;
 
-    // Upper-left contour ribbon
+    // Upper-left contour ribbon (quiet neutral hairline + subtle violet trace)
     drawRibbonCluster({
       originX: width * 0.06,
       originY: height * 0.14 - scrollShift * 0.45,
       baseRadius: scaleBase,
       rings: ringCount,
       phase: t * 0.28,
-      colorStops: { primary: '96, 165, 250', secondary: '139, 92, 246' },
+      colorStops: { primary: '113, 113, 122', secondary: '109, 40, 217' },
     });
 
     // Lower-right contour ribbon
@@ -224,7 +224,7 @@ function initTopoCanvas() {
       baseRadius: scaleBase * 1.08,
       rings: ringCount + 2,
       phase: -t * 0.22 + 1.4,
-      colorStops: { primary: '59, 130, 246', secondary: '168, 85, 247' },
+      colorStops: { primary: '82, 82, 91', secondary: '124, 58, 237' },
     });
   }
 
@@ -560,13 +560,13 @@ function initCinematicTeamShowcase() {
   if (!teamSection || !pinEl || !stages.length) return { setPaused: () => {} };
 
   const memberGlows = [
-    'rgba(168, 85, 247, 0.24)', // 01 Sumanth — Royal Violet
-    'rgba(96, 165, 250, 0.22)', // 02 Nandhan — Sapphire Blue
-    'rgba(129, 140, 248, 0.24)', // 03 K.R Duschith — Indigo-Violet
-    'rgba(203, 213, 225, 0.20)', // 04 Abhitha — Brushed Silver
-    'rgba(192, 132, 252, 0.24)', // 05 Meghana BM — Orchid Violet
-    'rgba(59, 130, 246, 0.24)', // 06 Jeeva — Cobalt Blue
-    'rgba(147, 197, 253, 0.24)', // 07 Harish M — Ice Silver-Blue
+    'rgba(139, 92, 246, 0.14)', // 01 Sumanth — Restrained Violet
+    'rgba(167, 139, 250, 0.12)', // 02 Nandhan — Soft Lavender-Silver
+    'rgba(212, 212, 216, 0.09)', // 03 K.R Duschith — Neutral Silver
+    'rgba(228, 228, 231, 0.09)', // 04 Abhitha — Pearl Neutral
+    'rgba(139, 92, 246, 0.13)', // 05 Meghana BM — Soft Violet
+    'rgba(212, 212, 216, 0.09)', // 06 Jeeva — Cool Zinc Silver
+    'rgba(167, 139, 250, 0.12)', // 07 Harish M — Silver-Violet
   ];
 
   let lastActiveIndex = 0;
@@ -694,18 +694,18 @@ function initCinematicTeamShowcase() {
     switch (variant) {
       case 'split-right':
         return {
-          entry: { x: 38, y: 14, scale: 1.04, opacity: 0, clipPath: 'inset(0% 0% 0% 100% round 1.5rem)' },
-          settledClip: 'inset(0% 0% 0% 0% round 1.5rem)',
+          entry: { x: 38, y: 14, scale: 1.04, opacity: 0, clipPath: 'inset(0% 0% 0% 100% round 1.25rem)' },
+          settledClip: 'inset(0% 0% 0% 0% round 1.25rem)',
         };
       case 'monolith':
         return {
-          entry: { x: 0, y: 26, scale: 0.92, opacity: 0, clipPath: 'inset(14% 16% 14% 16% round 1.5rem)' },
-          settledClip: 'inset(0% 0% 0% 0% round 1.5rem)',
+          entry: { x: 0, y: 26, scale: 0.92, opacity: 0, clipPath: 'inset(14% 16% 14% 16% round 1.25rem)' },
+          settledClip: 'inset(0% 0% 0% 0% round 1.25rem)',
         };
       case 'offset':
         return {
-          entry: { x: 0, y: 36, scale: 1.03, opacity: 0, clipPath: 'inset(100% 0% 0% 0% round 1.5rem)' },
-          settledClip: 'inset(0% 0% 0% 0% round 1.5rem)',
+          entry: { x: 0, y: 36, scale: 1.03, opacity: 0, clipPath: 'inset(100% 0% 0% 0% round 1.25rem)' },
+          settledClip: 'inset(0% 0% 0% 0% round 1.25rem)',
         };
       case 'horizon':
         return {
@@ -714,14 +714,14 @@ function initCinematicTeamShowcase() {
             y: 20,
             scale: 1.04,
             opacity: 0,
-            clipPath: 'inset(22% 8% 0% 8% round 999px 999px 1.75rem 1.75rem)',
+            clipPath: 'inset(22% 8% 0% 8% round 999px 999px 1.25rem 1.25rem)',
           },
-          settledClip: 'inset(0% 0% 0% 0% round 999px 999px 1.75rem 1.75rem)',
+          settledClip: 'inset(0% 0% 0% 0% round 999px 999px 1.25rem 1.25rem)',
         };
       case 'kinetic':
         return {
-          entry: { x: -34, y: 14, scale: 0.96, opacity: 0, clipPath: 'inset(0% 24% 0% 24% round 1.5rem)' },
-          settledClip: 'inset(0% 0% 0% 0% round 1.5rem)',
+          entry: { x: -34, y: 14, scale: 0.96, opacity: 0, clipPath: 'inset(0% 24% 0% 24% round 1.25rem)' },
+          settledClip: 'inset(0% 0% 0% 0% round 1.25rem)',
         };
       case 'finale':
         return {
@@ -730,8 +730,8 @@ function initCinematicTeamShowcase() {
         };
       default:
         return {
-          entry: { x: 0, y: 38, scale: 1.05, opacity: 0, clipPath: 'inset(16% 0% 100% 0% round 1.5rem)' },
-          settledClip: 'inset(0% 0% 0% 0% round 1.5rem)',
+          entry: { x: 0, y: 38, scale: 1.05, opacity: 0, clipPath: 'inset(16% 0% 100% 0% round 1.25rem)' },
+          settledClip: 'inset(0% 0% 0% 0% round 1.25rem)',
         };
     }
   }

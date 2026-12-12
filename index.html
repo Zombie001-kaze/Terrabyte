@@ -3,15 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#040817">
+  <meta name="theme-color" content="#0c0d10">
   <title>TERRABYTE — Beyond the Ordinary | Team 6</title>
   <meta name="description" content="Meet TERRABYTE — Team 6. Seven minds united by teamwork, creativity, leadership, and problem-solving.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23040817'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23a855f7' stroke-width='2'/%3E%3Cg transform='translate(32,32)'%3E%3Cpath d='M-4,-3 L-17,-6 L-13,-14 L-6,-18 Z' fill='%23f8fafc'/%3E%3Cpath d='M4,-3 L8,-18 L15,-12 L18,-6 Z' fill='%23cbd5e1'/%3E%3Cpath d='M4,4 L18,7 L12,15 L7,18 Z' fill='%23f8fafc'/%3E%3Cpath d='M-4,4 L-4,19 L-12,15 L-16,9 Z' fill='%23cbd5e1'/%3E%3Ccircle cx='0' cy='0' r='3' fill='%23c084fc'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230c0d10'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%238b5cf6' stroke-width='2'/%3E%3Cg transform='translate(32,32)'%3E%3Cpath d='M-4,-3 L-17,-6 L-13,-14 L-6,-18 Z' fill='%23f8fafc'/%3E%3Cpath d='M4,-3 L8,-18 L15,-12 L18,-6 Z' fill='%23cbd5e1'/%3E%3Cpath d='M4,4 L18,7 L12,15 L7,18 Z' fill='%23f8fafc'/%3E%3Cpath d='M-4,4 L-4,19 L-12,15 L-16,9 Z' fill='%23cbd5e1'/%3E%3Ccircle cx='0' cy='0' r='3' fill='%23a78bfa'/%3E%3C/g%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Orbitron:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
 
   <script>
     (function () {
@@ -203,7 +202,8 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="#hero" class="brand-link">
-        <svg class="brand-mark" viewBox="0 0 64 64" width="34" height="34" aria-hidden="true">
+        <span class="brand-seal" aria-hidden="true">
+          <svg class="brand-mark" viewBox="0 0 64 64" width="28" height="28">
           <defs>
             <linearGradient id="nav-purple" x1="0%" y1="0%" x2="100%" y2="100%">
               <stop offset="0%" stop-color="#c084fc" />
@@ -230,6 +230,7 @@
             <circle cx="0" cy="0" r="1.6" fill="#f3e8ff" />
           </g>
         </svg>
+        </span>
         <span class="brand-text">TERRABYTE</span>
       </a>
 
@@ -272,8 +273,9 @@
     <section id="hero" class="hero-section">
       <div class="container hero-layout">
         <div class="emblem-stage" aria-hidden="false">
-          <div class="emblem-halo" aria-hidden="true"></div>
-          <svg class="terabyte-emblem" viewBox="0 0 360 360" role="img">
+          <div class="emblem-seal">
+            <div class="emblem-halo" aria-hidden="true"></div>
+            <svg class="terabyte-emblem" viewBox="0 0 360 360" role="img">
             <title>TERRABYTE Team 6 geometric metallic-silver and violet aperture emblem</title>
             <defs>
               <linearGradient id="ring-grad" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -401,6 +403,7 @@
               </g>
             </g>
           </svg>
+          </div>
         </div>
 
         <h1 id="hero-title" tabindex="-1" class="hero-wordmark">
@@ -450,10 +453,10 @@
         </div>
 
         <a href="#about" class="scroll-cue">
-          <span class="scroll-cue-mouse" aria-hidden="true">
-            <span class="scroll-cue-wheel"></span>
-          </span>
-          <span>Scroll to explore</span>
+          <span class="scroll-cue-label">Scroll to explore</span>
+          <svg class="scroll-cue-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M8 3v10m-4-4 4 4 4-4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
         </a>
       </div>
     </section>
@@ -535,7 +538,7 @@
           <div id="team-stage-viewport" class="team-stage-viewport">
 
             <!-- 01. Captain Sumanth — Monumental Command Split Left -->
-            <article id="member-sumanth" class="member-stage" data-member-id="sumanth" data-variant="split-left" data-index="0" style="--member-accent: #a855f7; --member-accent-soft: rgba(168, 85, 247, 0.28);">
+            <article id="member-sumanth" class="member-stage" data-member-id="sumanth" data-variant="split-left" data-index="0" style="--member-accent: #a78bfa; --member-accent-soft: rgba(167, 139, 250, 0.16);">
               <span class="stage-bg-numeral" aria-hidden="true">01</span>
               <div class="stage-portrait-wrap">
                 <figure class="stage-portrait stage-portrait--has-photo stage-portrait--sumanth">
@@ -604,7 +607,7 @@
             </article>
 
             <!-- 02. Vice-Captain Nandhan — Reversed Wide Viewfinder Cinema -->
-            <article id="member-nandhan" class="member-stage" data-member-id="nandhan" data-variant="split-right" data-index="1" style="--member-accent: #60a5fa; --member-accent-soft: rgba(96, 165, 250, 0.26);">
+            <article id="member-nandhan" class="member-stage" data-member-id="nandhan" data-variant="split-right" data-index="1" style="--member-accent: #c4b5fd; --member-accent-soft: rgba(196, 181, 253, 0.14);">
               <span class="stage-bg-numeral" aria-hidden="true">02</span>
               <div class="stage-portrait-wrap">
                 <figure class="stage-portrait stage-portrait--has-photo stage-portrait--nandhan">
@@ -673,7 +676,7 @@
             </article>
 
             <!-- 03. K.R Duschith — 3-Column Apple Vision Centerpiece Monolith -->
-            <article id="member-duschith" class="member-stage" data-member-id="duschith" data-variant="monolith" data-index="2" style="--member-accent: #818cf8; --member-accent-soft: rgba(129, 140, 248, 0.28);">
+            <article id="member-duschith" class="member-stage" data-member-id="duschith" data-variant="monolith" data-index="2" style="--member-accent: #d4d4d8; --member-accent-soft: rgba(212, 212, 216, 0.12);">
               <span class="stage-bg-numeral" aria-hidden="true">03</span>
               <div class="stage-lead-col">
                 <div class="stage-meta" data-stagger>
@@ -740,7 +743,7 @@
             </article>
 
             <!-- 04. Abhitha — Full-Height Glass Backdrop + Overlapping Editorial Card -->
-            <article id="member-abhitha" class="member-stage" data-member-id="abhitha" data-variant="offset" data-index="3" style="--member-accent: #cbd5e1; --member-accent-soft: rgba(203, 213, 225, 0.24);">
+            <article id="member-abhitha" class="member-stage" data-member-id="abhitha" data-variant="offset" data-index="3" style="--member-accent: #e4e4e7; --member-accent-soft: rgba(228, 228, 231, 0.12);">
               <span class="stage-bg-numeral" aria-hidden="true">04</span>
               <div class="stage-portrait-wrap">
                 <figure class="stage-portrait stage-portrait--has-photo stage-portrait--abhitha">
@@ -810,7 +813,7 @@
             </article>
 
             <!-- 05. Meghana BM — Editorial Pull-Quote Left + Sculpted Arch Portrait Right -->
-            <article id="member-meghana" class="member-stage" data-member-id="meghana" data-variant="horizon" data-index="4" style="--member-accent: #c084fc; --member-accent-soft: rgba(192, 132, 252, 0.28);">
+            <article id="member-meghana" class="member-stage" data-member-id="meghana" data-variant="horizon" data-index="4" style="--member-accent: #a78bfa; --member-accent-soft: rgba(167, 139, 250, 0.15);">
               <span class="stage-bg-numeral" aria-hidden="true">05</span>
               <div class="stage-portrait-wrap">
                 <figure class="stage-portrait stage-portrait--has-photo stage-portrait--meghana">
@@ -878,7 +881,7 @@
             </article>
 
             <!-- 06. Jeeva — Kinetic Two-Tier Portrait & Spec Showcase -->
-            <article id="member-jeeva" class="member-stage" data-member-id="jeeva" data-variant="kinetic" data-index="5" style="--member-accent: #3b82f6; --member-accent-soft: rgba(59, 130, 246, 0.28);">
+            <article id="member-jeeva" class="member-stage" data-member-id="jeeva" data-variant="kinetic" data-index="5" style="--member-accent: #d4d4d8; --member-accent-soft: rgba(212, 212, 216, 0.12);">
               <span class="stage-bg-numeral" aria-hidden="true">06</span>
 
               <div class="stage-kinetic-top">
@@ -951,7 +954,7 @@
             </article>
 
             <!-- 07. Harish M — Circular Spotlight Portal Finale -->
-            <article id="member-harish" class="member-stage" data-member-id="harish" data-variant="finale" data-index="6" style="--member-accent: #93c5fd; --member-accent-soft: rgba(147, 197, 253, 0.28);">
+            <article id="member-harish" class="member-stage" data-member-id="harish" data-variant="finale" data-index="6" style="--member-accent: #c4b5fd; --member-accent-soft: rgba(196, 181, 253, 0.14);">
               <span class="stage-bg-numeral" aria-hidden="true">07</span>
               <div class="stage-portrait-wrap">
                 <figure class="stage-portrait stage-portrait--has-photo stage-portrait--harish">
@@ -1117,13 +1120,13 @@
     <section id="closing" class="section closing-section">
       <div class="container closing-box reveal-item">
         <div class="closing-orb" aria-hidden="true"></div>
-        <div class="closing-crest" aria-hidden="true">
-          <svg class="closing-emblem" viewBox="0 0 120 120" width="76" height="76">
+        <div class="closing-crest closing-seal" aria-hidden="true">
+          <svg class="closing-emblem" viewBox="0 0 120 120" width="66" height="66">
             <defs>
               <linearGradient id="close-ring" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#e9d5ff" stop-opacity="0.9" />
-                <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.7" />
-                <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.35" />
+                <stop offset="0%" stop-color="#e9d5ff" stop-opacity="0.85" />
+                <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.65" />
+                <stop offset="100%" stop-color="#a1a1aa" stop-opacity="0.3" />
               </linearGradient>
               <linearGradient id="close-blade" x1="0%" y1="0%" x2="100%" y2="100%">
                 <stop offset="0%" stop-color="#f8fafc" />
@@ -1131,16 +1134,16 @@
               </linearGradient>
             </defs>
             <circle cx="60" cy="60" r="46" fill="none" stroke="url(#close-ring)" stroke-width="1.4" />
-            <circle cx="60" cy="60" r="53" fill="none" stroke="#93c5fd" stroke-width="0.75" stroke-dasharray="2.5 8" opacity="0.35" />
+            <circle cx="60" cy="60" r="53" fill="none" stroke="#a1a1aa" stroke-width="0.75" stroke-dasharray="2.5 8" opacity="0.3" />
             <g transform="translate(60,60)">
               <path d="M-3,-2 L-30,-8 L-24,-22 L-13,-30 Z" fill="url(#close-blade)" opacity="0.95" />
               <path d="M2,-3 L13,-30 L24,-21 L30,-8 Z" fill="url(#close-blade)" opacity="0.9" />
               <path d="M3,2 L30,9 L22,23 L13,29 Z" fill="url(#close-blade)" opacity="0.95" />
               <path d="M-1,3 L-6,31 L-20,25 L-28,14 Z" fill="url(#close-blade)" opacity="0.9" />
-              <path d="M-11,-32 L11,-32 L4,-21 L-2,-27 Z" fill="#a855f7" opacity="0.85" />
-              <path d="M32,-6 L31,9 L19,-2 L26,4 Z" fill="#a855f7" opacity="0.85" />
-              <path d="M12,30 L-3,33 L6,20 L1,26 Z" fill="#60a5fa" opacity="0.8" />
-              <path d="M-30,13 L-32,-4 L-19,5 L-25,-1 Z" fill="#60a5fa" opacity="0.8" />
+              <path d="M-11,-32 L11,-32 L4,-21 L-2,-27 Z" fill="#8b5cf6" opacity="0.85" />
+              <path d="M32,-6 L31,9 L19,-2 L26,4 Z" fill="#8b5cf6" opacity="0.85" />
+              <path d="M12,30 L-3,33 L6,20 L1,26 Z" fill="#a78bfa" opacity="0.75" />
+              <path d="M-30,13 L-32,-4 L-19,5 L-25,-1 Z" fill="#a78bfa" opacity="0.75" />
               <circle cx="0" cy="0" r="4" fill="#f3e8ff" />
             </g>
           </svg>
@@ -1182,22 +1185,78 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-brand">TERRABYTE &middot; Beyond the Ordinary</p>
-      <p class="footer-meta">Team 6 Showcase &middot; Sumanth, Nandhan, K.R Duschith, Abhitha, Meghana BM, Jeeva, Harish M</p>
-      <a
-        href="https://www.instagram.com/terrabyte.exe?knvt=MXE5OTF5c2NyOXc4OA=="
-        target="_blank"
-        rel="noopener noreferrer"
-        class="footer-social"
-      >
-        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-          <rect x="3" y="3" width="18" height="18" rx="5" />
-          <circle cx="12" cy="12" r="4" />
-          <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-        </svg>
-        <span>@terrabyte.exe</span>
-      </a>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col--brand">
+          <div class="footer-brand-lockup">
+            <span class="brand-seal brand-seal--sm" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="22" height="22">
+                <circle cx="32" cy="32" r="22" fill="none" stroke="#8b5cf6" stroke-width="1.5" />
+                <g transform="translate(32,32)">
+                  <path d="M-1,-1 L-17,-4 L-14,-12 L-8,-16 Z" fill="#f8fafc" />
+                  <path d="M1,-1 L8,-16 L14,-11 L17,-5 Z" fill="#cbd5e1" />
+                  <path d="M1,1 L17,6 L12,13 L7,16 Z" fill="#f8fafc" />
+                  <path d="M-1,1 L-3,18 L-11,14 L-15,9 Z" fill="#cbd5e1" />
+                </g>
+              </svg>
+            </span>
+            <span class="footer-brand">TERRABYTE</span>
+          </div>
+          <p class="footer-summary">
+            Team 6 Collective. Seven individuals united by leadership, creativity, and engineering craft.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-list">
+            <li><a href="#hero" class="footer-link">Overview</a></li>
+            <li><a href="#about" class="footer-link">About Team</a></li>
+            <li><a href="#team" class="footer-link">Team Roster</a></li>
+            <li><a href="#strengths" class="footer-link">Strengths</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Leadership &amp; Roster</h3>
+          <ul class="footer-list footer-list--roster">
+            <li><a href="#member-sumanth" class="footer-link" data-member-jump="sumanth">Sumanth</a></li>
+            <li><a href="#member-nandhan" class="footer-link" data-member-jump="nandhan">Nandhan</a></li>
+            <li><a href="#member-duschith" class="footer-link" data-member-jump="duschith">K.R Duschith</a></li>
+            <li><a href="#member-abhitha" class="footer-link" data-member-jump="abhitha">Abhitha</a></li>
+            <li><a href="#member-meghana" class="footer-link" data-member-jump="meghana">Meghana BM</a></li>
+            <li><a href="#member-jeeva" class="footer-link" data-member-jump="jeeva">Jeeva</a></li>
+            <li><a href="#member-harish" class="footer-link" data-member-jump="harish">Harish M</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Connect</h3>
+          <div class="footer-connect-links">
+            <a
+              href="https://www.instagram.com/terrabyte.exe?knvt=MXE5OTF5c2NyOXc4OA=="
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-social"
+            >
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+              <span>Instagram &middot; @terrabyte.exe</span>
+            </a>
+            <button type="button" class="footer-deck-trigger" data-open-member="sumanth">
+              View Member Directory
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">TERRABYTE &middot; Beyond the Ordinary</p>
+        <p class="footer-meta">Team 6 Official Showcase</p>
+      </div>
     </div>
   </footer>
 
