@@ -485,7 +485,7 @@ function initScrollSpy() {
 function initPointerSheen() {
   if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
 
-  const cards = document.querySelectorAll('.about-statement-card, .pillar-card');
+  const cards = document.querySelectorAll('.about-statement-card, .pillar-card, .mpower-board');
   cards.forEach((card) => {
     let framePending = false;
     let pointerX = 0;

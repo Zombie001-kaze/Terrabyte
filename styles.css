@@ -518,8 +518,9 @@
   .nav-link {
     display: inline-flex;
     align-items: center;
+    white-space: nowrap;
     min-block-size: 2.35rem;
-    padding: 0.4rem 0.9rem;
+    padding: 0.4rem 0.82rem;
     border-radius: var(--radius-pill);
     font-size: 0.88rem;
     font-weight: 500;
@@ -909,6 +910,47 @@
       gap: 1.5rem;
     }
   }
+
+  /* mPOWER Training & Hosts Section (Stone Off-White) */
+  .mpower-section {
+    background-color: var(--canvas-subtle);
+    border-block-start: 1px solid var(--border-light);
+  }
+
+  .mpower-head {
+    text-align: center;
+    display: grid;
+    justify-items: center;
+    margin-block-end: 3rem;
+  }
+
+  .mpower-board {
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr;
+    border-radius: var(--radius-lg);
+    background: var(--surface-white);
+    border: 1px solid var(--border-light);
+    box-shadow:
+      0 2px 6px rgba(17, 24, 39, 0.04),
+      0 24px 56px -24px rgba(17, 24, 39, 0.12);
+    transition: border-color 0.25s ease, box-shadow 0.25s var(--ease-smooth);
+  }
+
+  .mpower-board:hover {
+    border-color: rgba(109, 40, 217, 0.22);
+    box-shadow:
+      0 4px 10px rgba(17, 24, 39, 0.05),
+      0 26px 60px -22px rgba(17, 24, 39, 0.15);
+  }
+
+  @media (min-width: 44rem) {
+    .mpower-board {
+      grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
+      align-items: stretch;
+    }
+  }
 }
 
 @layer components {
@@ -1289,7 +1331,7 @@
     transition: opacity 0.35s ease;
   }
 
-  :where(.about-statement-card, .pillar-card):hover .card-sheen {
+  :where(.about-statement-card, .pillar-card, .mpower-board):hover .card-sheen {
     opacity: 1;
   }
 
@@ -1947,9 +1989,151 @@
     text-wrap: pretty;
   }
 
-  /* Closing Section (Stone Off-White) */
+  /* mPOWER Program Logo & Host Split Board */
+  .mpower-logo-lockup {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.65rem;
+    margin-block-end: 1.25rem;
+  }
+
+  .mpower-logo-frame {
+    inline-size: clamp(7.25rem, 16vw, 9.5rem);
+    aspect-ratio: 594 / 360;
+    padding: 0.35rem;
+    border-radius: var(--radius-md);
+    background: #0d0e12;
+    border: 1px solid var(--border-light-strong);
+    box-shadow:
+      0 12px 28px -10px rgba(17, 24, 39, 0.28),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    overflow: hidden;
+  }
+
+  .mpower-logo-img {
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: calc(var(--radius-md) - 0.25rem);
+    display: block;
+  }
+
+  .mpower-logo-caption {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.26rem 0.78rem;
+    border-radius: var(--radius-pill);
+    background: var(--surface-white);
+    border: 1px solid var(--border-light-strong);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: var(--ink-secondary);
+  }
+
+  .host-card {
+    position: relative;
+    z-index: 1;
+    padding: clamp(2.15rem, 1.5rem + 2.5vw, 3.5rem) clamp(1.5rem, 1rem + 2vw, 2.75rem);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.4rem;
+  }
+
+  .mpower-divider {
+    position: relative;
+    z-index: 1;
+    inline-size: 100%;
+    block-size: 1px;
+    background: linear-gradient(90deg, transparent 0%, rgba(17, 24, 39, 0.14) 15%, rgba(17, 24, 39, 0.14) 85%, transparent 100%);
+  }
+
+  @media (min-width: 44rem) {
+    .mpower-divider {
+      inline-size: 1px;
+      block-size: auto;
+      background: linear-gradient(180deg, transparent 0%, rgba(17, 24, 39, 0.14) 14%, rgba(17, 24, 39, 0.14) 86%, transparent 100%);
+    }
+  }
+
+  .host-avatar-frame {
+    --host-avatar-size: clamp(9.75rem, 20vw, 12rem);
+    inline-size: var(--host-avatar-size);
+    block-size: var(--host-avatar-size);
+    flex: 0 0 auto;
+    padding: 0.25rem;
+    border-radius: 50%;
+    background: var(--surface-white);
+    border: 1px solid var(--border-light-strong);
+    box-shadow:
+      0 0 0 1px rgba(109, 40, 217, 0.12),
+      0 18px 36px -14px rgba(17, 24, 39, 0.22);
+  }
+
+  .host-avatar-clip {
+    position: relative;
+    inline-size: 100%;
+    block-size: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+    background: var(--canvas-subtle);
+  }
+
+  .host-avatar-img {
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.45s var(--ease-smooth);
+  }
+
+  .host-avatar-img--krishna {
+    object-position: 50% 14%;
+  }
+
+  .host-avatar-img--mridula {
+    object-position: 46% 36%;
+    transform: scale(1.82);
+    transform-origin: 46% 39%;
+  }
+
+  .host-card:hover .host-avatar-img--krishna {
+    transform: scale(1.03);
+  }
+
+  .host-card:hover .host-avatar-img--mridula {
+    transform: scale(1.87);
+  }
+
+  .host-meta {
+    display: grid;
+    gap: 0.3rem;
+  }
+
+  .host-name {
+    font-family: var(--font-display);
+    font-size: clamp(1.18rem, 1.02rem + 0.55vw, 1.48rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: var(--ink-primary);
+  }
+
+  .host-role {
+    font-family: var(--font-sans);
+    font-size: clamp(0.95rem, 0.88rem + 0.22vw, 1.05rem);
+    font-style: italic;
+    font-weight: 500;
+    color: var(--violet-700);
+  }
+
+  /* Closing Section (Warm Off-White) */
   .closing-section {
-    background-color: var(--canvas-subtle);
+    background-color: var(--canvas-light);
     border-block-start: 1px solid var(--border-light);
     padding-block-end: clamp(4.5rem, 3.5rem + 4.5vw, 8rem);
   }
@@ -2603,9 +2787,13 @@
   }
 
   html[data-motion="paused"] .terabyte-emblem:hover .emblem-rotor,
-  html[data-motion="paused"] :where(.btn:hover, .btn--primary:hover, .btn--ghost:hover, .btn--social:hover, .header-social-link:hover, .pillar-card:hover, .node-pill:hover, .inspect-btn:hover) {
+  html[data-motion="paused"] :where(.btn:hover, .btn--primary:hover, .btn--ghost:hover, .btn--social:hover, .header-social-link:hover, .pillar-card:hover, .node-pill:hover, .inspect-btn:hover, .host-card:hover .host-avatar-img--krishna) {
     transform: none !important;
     rotate: 0deg !important;
+  }
+
+  html[data-motion="paused"] .host-card:hover .host-avatar-img--mridula {
+    transform: scale(1.82) !important;
   }
 
   html[data-motion="paused"] .stage-ambient-glow {
@@ -2666,6 +2854,9 @@
     .team-hud,
     .portrait-depth-fg,
     .pillar-card,
+    .mpower-board,
+    .mpower-logo-frame,
+    .host-avatar-frame,
     .closing-box,
     .metric-chip,
     .dialog-field,
